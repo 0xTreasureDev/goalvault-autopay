@@ -1,0 +1,29 @@
+{
+  "network": {
+    "lasna": {
+      "chainId": 5318007,
+      "rpc": "https://lasna-rpc.rnk.dev/",
+      "explorer": "https://lasna.reactscan.net"
+    },
+    "sepolia": {
+      "chainId": 11155111,
+      "rpc": "https://ethereum-sepolia-rpc.publicnode.com",
+      "explorer": "https://sepolia.etherscan.io"
+    }
+  },
+  "deployer": "0xE54450f41cF38043380c478AC1852b2BFE49857A",
+  "goalWatcher": "0x6D0D9eE016f239c8568502F63E3f4bd069f5d3C8",
+  "goalWatcherDeployTx": "0x7167df66fb31172fa0b8fe06287e16fd0567da4752f4e20bf3d35fa0a86e9747",
+  "goalVault": "0x2CAFa3f4a8E7b562E104B05FC6b0da2b13Db89F0",
+  "goalVaultDeployTx": "0x7b9975d529277e7cbcd2cea8ef073e80fe75bc389b89ffc3f3e5681c228b24cd",
+  "setVaultTx": "0xe913e6eb345fff85dbfb7ab32997d28c44b02fcb1f24d0e482d78886ccfd4c26",
+  "deployedAt": "2026-12-03T09:11:18.632Z",
+  "demo": {
+    "goalId": "1",
+    "beneficiary": "0x8fE9CaA8748A94f4494397d45924B373C175c326",
+    "createTx": "0x5fbca5bea51c0c792a1fd4c21be1bdf83816b515b12257b806e538af83439894",
+    "depositTx1": "0x95e43f18ef474e7fc78fc2a2d5c89c2c36825a92832f1376f3e47d42d1358088",
+    "depositTx2": "0xf0720ba88b5d66400ea7246662fd58dbf6e8203f457c5bed8267f949a845fb95",
+    "released": false
+  }
+}

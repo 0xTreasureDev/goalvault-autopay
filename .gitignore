@@ -1,0 +1,9 @@
+.keys/
+.tools/
+out/
+cache/
+scripts/node_modules/
+# Vendored reactive-lib-omni checkout carries its own .git and is excluded
+# from this repository; fetch it from Reactive's official sources and place
+# it at lib/reactive-lib-omni (see foundry.toml) before building.
+lib/

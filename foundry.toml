@@ -1,0 +1,13 @@
+[profile.default]
+src = "contracts"
+test = "test"
+out = "out"
+libs = ["lib"]
+solc_version = "0.8.29"
+remappings = ["@reactive/=lib/reactive-lib-omni/"]
+optimizer = true
+optimizer_runs = 200
+
+[rpc_endpoints]
+lasna = "https://lasna-rpc.rnk.dev/"
+sepolia = "https://ethereum-sepolia-rpc.publicnode.com"
